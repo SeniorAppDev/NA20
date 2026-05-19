@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1078900882149",
+    "project_id": "na20-betrepublic",
+    "storage_bucket": "na20-betrepublic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1078900882149:android:f067de6b39f8bd2eb5320c",
+        "android_client_info": {
+          "package_name": "com.betrepublic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE_7rmZ3sumchtJSvgdMogbp4EqIvWw2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
